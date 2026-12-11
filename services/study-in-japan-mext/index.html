@@ -11,8 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/mext-planner.js" defer></script>
 </head>
-<body>
+<body class="mext-redesign">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" id="top">
   <div class="frame header-inner">
@@ -28,14 +29,98 @@
 <main id="main">
 <section class="detail frame">
   <a class="back" href="../../#topics">All services</a>
-  <header class="detail-hero sage">
-    <div><h1>Study in Japan &amp; MEXT</h1><p>Choose a study path, strengthen your research plan, and get ready for the MEXT interview.</p></div>
-    <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M8 25 47 10l39 15-39 16Z"/><path d="M22 32v17c13 11 37 11 50 0V32m13-7v23M18 64h51m-47 0v9h52V62H31"/><path d="m8 51 5 4m68 11 8-4"/></svg>
+  <header class="mext-hero">
+    <div>
+      <p class="eyebrow">30-minute one-on-one call</p>
+      <h1>Study in Japan &amp; MEXT</h1>
+      <p>Work with Khalil, a MEXT scholar and Nagoya University engineering graduate, on the decision or application step in front of you.</p>
+      <div class="cta-row">
+        <a class="button" href="#request">Request a MEXT session</a>
+        <a class="button outline" href="#prepare">Build your prep notes</a>
+      </div>
+    </div>
+    <img src="../../assets/nagoya-graduation.webp" alt="Khalil at his Nagoya University graduation">
   </header>
-  <div class="detail-content">
-    <section><h2>Who it’s for</h2><p>For prospective students deciding where to study in Japan and MEXT applicants preparing a research plan or interview.</p></section>
-    <section><h2>What we can work on</h2><ul><li>Compare programs, labs, and scholarship routes against your goals.</li><li>Review your research plan and identify where a reader may need more context.</li><li>Practice explaining your motivation and research in a mock interview.</li></ul></section>
-    <section class="takeaway sage"><h2>What you’ll take away</h2><p>A shortlist or a clear next decision, with prioritized revisions or interview practice points you can use on your own.</p><p><a href="../../#prepare">Build your session prep notes</a></p></section>
+  <section class="mext-options" aria-labelledby="session-topics">
+    <h2 id="session-topics">What we can work on</h2>
+    <div class="mext-options-grid">
+      <article><h3>Choose a university or lab</h3><p>Compare programs, labs, and scholarship routes. Leave with a shortlist or a clear next decision.</p></article>
+      <article><h3>Strengthen your research plan</h3><p>Find where a reviewer may need more context. Leave with a list of revisions in priority order.</p></article>
+      <article><h3>Practice for the interview</h3><p>Rehearse how you explain your motivation and research. Leave with specific answers to work on.</p></article>
+    </div>
+  </section>
+  <section class="session-request" id="request" aria-labelledby="request-title">
+    <div>
+      <h2 id="request-title">Request a MEXT session</h2>
+      <p>Message me with your application stage, any deadline, and what you’d like to work on. I’ll confirm the session fee and availability with you.</p>
+    </div>
+    <!-- Replace this inquiry link with the booking URL when it is ready. -->
+    <a class="button" href="https://www.instagram.com/karu_in_japan/">Message me on Instagram</a>
+  </section>
+</section>
+<section class="section" id="prepare">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Your session</span>
+      <h2>Prepare for a MEXT session</h2>
+    </div>
+
+    <div class="prep-grid">
+      <div>
+        <div class="prep-group" role="group" aria-labelledby="stage-label">
+          <p id="stage-label">Where are you? <span>Pick one</span></p>
+          <div class="chip-row" id="stage-row">
+            <button class="chip" type="button" data-stage="starting" aria-pressed="true">Just starting</button>
+            <button class="chip" type="button" data-stage="choosing" aria-pressed="false">Choosing a university</button>
+            <button class="chip" type="button" data-stage="documents" aria-pressed="false">Writing documents</button>
+            <button class="chip" type="button" data-stage="interview" aria-pressed="false">Interview prep</button>
+            <button class="chip" type="button" data-stage="accepted" aria-pressed="false">Accepted — moving</button>
+            <button class="chip" type="button" data-stage="injapan" aria-pressed="false">Already in Japan</button>
+          </div>
+        </div>
+        <div class="prep-group" role="group" aria-labelledby="topic-label">
+          <p id="topic-label">Your focus? <span>Pick one</span></p>
+          <div class="chip-row" id="topic-row">
+            <button class="chip" type="button" data-topic="mext" aria-pressed="true">MEXT guidance</button>
+            <button class="chip" type="button" data-topic="study" aria-pressed="false">Studying in Japan</button>
+            <button class="chip" type="button" data-topic="applications" aria-pressed="false">Applications</button>
+            <button class="chip" type="button" data-topic="living" aria-pressed="false">Living in Japan</button>
+            <button class="chip" type="button" data-topic="career" aria-pressed="false">Career &amp; jobs</button>
+            <button class="chip" type="button" data-topic="mentorship" aria-pressed="false">A decision</button>
+          </div>
+        </div>
+        <p class="prep-note">Pick your stage and focus, then copy your notes to bring to a session.</p>
+      </div>
+
+      <aside class="plan" aria-live="polite" aria-label="Your session plan">
+        <h3>Your session plan</h3>
+        <p class="plan-sub" id="plan-sub"></p>
+        <h4>How it runs</h4>
+        <div class="agenda">
+          <div class="row">
+            <span class="time">0–5 min</span>
+            <p class="what"><b>Your situation</b>Where you are, and what you want from the call.</p>
+          </div>
+          <div class="row">
+            <span class="time">5–25 min</span>
+            <p class="what"><b id="agenda-focus-title">Deep dive</b><span id="agenda-focus-text"></span></p>
+          </div>
+          <div class="row">
+            <span class="time">25–30 min</span>
+            <p class="what"><b>Next steps</b>What to do next — and in what order.</p>
+          </div>
+        </div>
+        <h4>Bring this</h4>
+        <ul id="bring-list"></ul>
+        <h4>Ask this</h4>
+        <ul id="question-list"></ul>
+        <div class="plan-actions">
+          <button class="btn btn-outline" type="button" id="copy-btn">Copy prep notes</button>
+          <a class="button" href="#request">Request a MEXT session</a>
+        </div>
+        <p class="copy-msg" id="copy-msg" role="status"></p>
+      </aside>
+    </div>
   </div>
 </section>
 </main>
