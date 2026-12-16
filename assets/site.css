@@ -144,7 +144,40 @@ figcaption span { color: var(--red); font-size: .9rem; }
 .story .text-link, .community .text-link, .questions .text-link { margin: 1.5rem 1rem 0 0; }
 .community, .questions, .prep-grid { align-items: start; }
 .community h2, .questions h2, .detail h2, #prepare h2 { font-size: clamp(2rem, 3.55vw, 3.7rem); }
-.community p:not(.label) { margin-top: 1rem; max-width: 40ch; }
+.community { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); gap: 5%; }
+.community p { margin-top: 1rem; max-width: 45ch; font-size: clamp(1rem, 1.4vw, 1.25rem); }
+.feature { display: block; }
+.feature-image { position: relative; overflow: hidden; background: #eeede6; margin-bottom: 1.5rem; }
+.feature-image img { height: auto; aspect-ratio: 16 / 9; }
+#watch img { aspect-ratio: 2 / 3; }
+#watch .text-link { margin: 1rem .8rem 0 0; }
+.play {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--paper);
+}
+.play::after {
+  content: "";
+  border-block: .48rem solid transparent;
+  border-left: .78rem solid var(--red);
+  margin-left: .16rem;
+}
+.feature:hover .play { background: var(--red); }
+.feature:hover .play::after { border-left-color: white; }
+.feature:hover .text-link { color: var(--red); }
+@media (prefers-reduced-motion: no-preference) {
+  .feature img { transition: transform .55s ease; }
+  .feature:hover img { transform: scale(1.025); }
+}
+@media (max-width: 720px) {
+  #watch { max-width: 25rem; }
+}
 details { padding: 1.25rem 0; }
 details:last-child { border-bottom: 1px solid var(--rule); }
 summary { font-weight: 600; cursor: pointer; }
