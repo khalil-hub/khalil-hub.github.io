@@ -11,6 +11,44 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .hero .hero-lead-editorial {
+      position: relative;
+      padding-inline-start: 1rem;
+      color: #34453b;
+      font-family: "Space Grotesk", "DM Sans", sans-serif;
+      font-size: clamp(1rem, 1.8vw, 1.18rem);
+      line-height: 1.5;
+    }
+    .hero-lead-editorial::before {
+      position: absolute;
+      inset: 0.2em auto 0.2em 0;
+      width: 3px;
+      background: #a04336;
+      content: "";
+    }
+    .hero-lead-editorial strong {
+      display: block;
+      margin-bottom: 0.32em;
+      color: #212b24;
+      font-size: 1.23em;
+      line-height: 1.16;
+      letter-spacing: -0.045em;
+      font-weight: 700;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-lead-editorial::before {
+        transform-origin: top;
+        animation: hero-accent-in 550ms cubic-bezier(.22, 1, .36, 1) both;
+      }
+      .hero-lead-editorial strong {
+        animation: hero-line-in 420ms ease-out both;
+      }
+      @keyframes hero-accent-in { from { transform: scaleY(0); } }
+      @keyframes hero-line-in { from { opacity: 0; transform: translateY(0.35em); } }
+    }
+  </style>
 </head>
 <body class="mext-redesign">
 <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +68,7 @@
   <div class="hero-copy">
     <p class="eyebrow">Karu Chan · Your guide to Japan</p>
     <h1>Study. Build. Discover.<br>Experience Japan.</h1>
-    <p class="hero-lead">Planning to study or do business in Japan? Looking for rare Japanese special edition items—or ready to learn Japanese with confidence? Explore practical guidance, curated finds, and one-on-one support, all in one place.</p>
+    <p class="hero-lead hero-lead-editorial"><strong>Study here. Build here. Speak Japanese.</strong><span>Get one-on-one help with MEXT, business in Japan, and learning Japanese. Discover Japan-only finds along the way.</span></p>
     <div class="cta-row">
       <a class="button" href="#topics">Explore my services</a>
       <a class="button outline" href="#about">Meet Karu Chan</a>
