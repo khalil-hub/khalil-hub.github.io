@@ -3,163 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karu Chan | Study, learn Japanese & do business in Japan</title>
   <meta name="description" content="Karu Chan helps people study or do business in Japan, discover Japanese special edition items, and learn Japanese.">
-  <meta name="theme-color" content="#f5f0e6">
-  <title>Karu Chan | Japan, Business & Japanese Culture</title>
-  <link rel="icon" href="assets/compass.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://khalil-hub.github.io/">
+  <meta property="og:title" content="Karu Chan | Study, learn Japanese & do business in Japan">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://khalil-hub.github.io/">
+  <meta property="og:image" content="https://khalil-hub.github.io/assets/khalil-nagoya.webp">
+  <link rel="icon" href="/assets/compass.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <style>
-    .hero .hero-lead-editorial {
-      position: relative;
-      padding-inline-start: 1rem;
-      color: #34453b;
-      font-family: "Space Grotesk", "DM Sans", sans-serif;
-      font-size: clamp(1rem, 1.8vw, 1.18rem);
-      line-height: 1.5;
-    }
-    .hero-lead-editorial::before {
-      position: absolute;
-      inset: 0.2em auto 0.2em 0;
-      width: 3px;
-      background: #a04336;
-      content: "";
-    }
-    .hero-lead-editorial strong {
-      display: block;
-      margin-bottom: 0.32em;
-      color: #212b24;
-      font-size: 1.23em;
-      line-height: 1.16;
-      letter-spacing: -0.045em;
-      font-weight: 700;
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .hero-lead-editorial::before {
-        transform-origin: top;
-        animation: hero-accent-in 550ms cubic-bezier(.22, 1, .36, 1) both;
-      }
-      .hero-lead-editorial strong {
-        animation: hero-line-in 420ms ease-out both;
-      }
-      @keyframes hero-accent-in { from { transform: scaleY(0); } }
-      @keyframes hero-line-in { from { opacity: 0; transform: translateY(0.35em); } }
-    }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@1&amp;display=swap">
+  <link rel="stylesheet" href="/assets/site.css?v=karu2">
+  <script defer src="/assets/motion.js"></script>
 </head>
-<body class="mext-redesign">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header" id="top">
-  <div class="frame header-inner">
-    <a class="brand" href="./"><img src="assets/compass.svg" width="32" height="32" alt="">Karu Chan</a>
-    <nav aria-label="Main navigation">
-      <a href="#topics">Services</a>
-      <a href="#about">About</a>
-      <a href="#events">Events</a>
-      <a href="#watch">Watch</a>
-    </nav>
-  </div>
+<header class="frame mast">
+  <a class="brand" href="/" aria-label="Karu Chan home"><span aria-hidden="true"></span>Karu Chan</a>
+  <nav aria-label="Main">
+    <a href="/#topics">Services</a>
+    <a href="/#about">About</a>
+    <a href="/#events">Events</a>
+    <a href="/#watch">Watch</a>
+  </nav>
+  <a class="contact" href="https://www.instagram.com/karu_in_japan/">Get in touch ↗</a>
 </header>
 <main id="main">
-<section class="hero frame">
-  <div class="hero-copy">
-    <p class="eyebrow">Karu Chan · Your guide to Japan</p>
-    <h1>Study. Build. Discover.<br>Experience Japan.</h1>
-    <p class="hero-lead hero-lead-editorial"><strong>Study here. Build here. Speak Japanese.</strong><span>Get one-on-one help with MEXT, business in Japan, and learning Japanese. Discover Japan-only finds along the way.</span></p>
-    <div class="cta-row">
-      <a class="button" href="#topics">Explore my services</a>
-      <a class="button outline" href="#about">Meet Karu Chan</a>
+  <section class="hero frame">
+    <div class="intro">
+      <p class="label"><span class="sun"></span> Based in Nagoya, Japan</p>
+      <h1>Japan,<br>up <em>close.</em></h1>
+      <p class="lead">I’m Karu, a MEXT scholar and engineer in Nagoya. I help you study in Japan, speak Japanese, and take your first steps in business here.</p>
+      <div class="cta-row">
+        <a class="button" href="#topics">Explore services <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="#about">My story</a>
+      </div>
     </div>
-  </div>
-  <figure class="hero-photo">
-    <img src="assets/khalil-nagoya.webp" fetchpriority="high" alt="Karu Chan in Japan">
-  </figure>
-</section>
-<section class="services frame" id="topics" aria-labelledby="services-title">
-  <div class="section-head">
-    <p class="eyebrow">What can I help you with?</p>
-    <h2 id="services-title">Choose your Japan journey</h2>
-  </div>
-  <div class="service-grid">
-    <a class="service-card sage featured-service" href="services/study-in-japan-mext/">
-      <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M8 25 47 10l39 15-39 16Z"/><path d="M22 32v17c13 11 37 11 50 0V32m13-7v23M18 64h51m-47 0v9h52V62H31"/><path d="m8 51 5 4m68 11 8-4"/></svg>
-      <h3>Study in Japan &amp; MEXT</h3>
-      <p>Get clear guidance for your application, interview preparation, and life as an international student.</p>
-      <span class="card-action">Explore study support <span class="arrow" aria-hidden="true">→</span></span>
-    </a>
-    <a class="service-card rose" href="services/japanese-learning/">
-      <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M12 12h60a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8H43L25 70V56H12a8 8 0 0 1-8-8V20a8 8 0 0 1 8-8Z"/><path d="M21 27h41M40 23v21m-15-9c7 14 22 14 33 9 10-6-2-14-11-9-9 4-11 11-11 15m31 16h16m-8-8v16"/></svg>
-      <h3>Learn Japanese</h3>
-      <p>Build a realistic routine, improve your speaking confidence, and prepare for the JLPT.</p>
-      <span class="card-action">Explore Japanese learning <span class="arrow" aria-hidden="true">→</span></span>
-    </a>
-    <a class="service-card gold" href="services/business-in-japan/">
-      <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M14 22h67v12H14ZM23 44h49v9H23Z"/><path d="M9 19c22 8 54 8 77 0M18 33h59M29 35l-3 39m43-39 3 39M24 54h48M46 33v20M14 74h66"/><path d="M9 49h8m62-2h8M46 11V5"/></svg>
-      <h3>Business in Japan</h3>
-      <p>Understand the market, prepare for local partnerships, and navigate your next move with confidence.</p>
-      <span class="card-action">Explore business support <span class="arrow" aria-hidden="true">→</span></span>
-    </a>
-    <a class="service-card sky" href="#watch">
-      <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M13 12h70v58H13Z"/><path d="M24 23h48v42H24ZM32 36h32M32 46h32M32 56h20"/><circle cx="20" cy="72" r="4"/><circle cx="76" cy="72" r="4"/></svg>
-      <h3>Japanese Special Editions</h3>
-      <p>Discover distinctive Japanese products, limited releases, and memorable cultural finds.</p>
-      <span class="card-action">Discover the collection <span class="arrow" aria-hidden="true">→</span></span>
-    </a>
-  </div>
-</section>
-<section class="about-section" id="about">
-  <div class="frame about">
-    <figure class="about-photo">
-      <img src="assets/nagoya-graduation.webp" loading="lazy" alt="Karu Chan at Nagoya University">
+    <figure class="portrait">
+      <div class="crop"><img src="/assets/khalil-nagoya.webp" alt="Karu wearing a woven hat outside a Japanese shop" fetchpriority="high"></div>
+      <figcaption><span lang="ja">カルちゃん</span> Karu Chan</figcaption>
     </figure>
+  </section>
+  <section id="topics" class="frame section">
+    <p class="label">Services &amp; discoveries</p>
+    <h2>Where to <em>start.</em></h2>
+    <div class="routes">
+      <a href="/services/study-in-japan-mext/">
+        <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M8 25 47 10l39 15-39 16Z"/><path d="M22 32v17c13 11 37 11 50 0V32m13-7v23M18 64h51m-47 0v9h52V62H31"/><path d="m8 51 5 4m68 11 8-4"/></svg>
+        <h3>Study in Japan</h3>
+        <p>Compare labs, refine your MEXT research plan, and rehearse your interview.</p>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="/services/japanese-learning/">
+        <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M12 12h60a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8H43L25 70V56H12a8 8 0 0 1-8-8V20a8 8 0 0 1 8-8Z"/><path d="M21 27h41M40 23v21m-15-9c7 14 22 14 33 9 10-6-2-14-11-9-9 4-11 11-11 15m31 16h16m-8-8v16"/></svg>
+        <h3>Learn Japanese</h3>
+        <p>Practice everyday conversations and build a weekly plan for the JLPT.</p>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="/services/business-in-japan/">
+        <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M14 22h67v12H14ZM23 44h49v9H23Z"/><path d="M9 19c22 8 54 8 77 0M18 33h59M29 35l-3 39m43-39 3 39M24 54h48M46 33v20M14 74h66"/><path d="M9 49h8m62-2h8M46 11V5"/></svg>
+        <h3>Business in Japan</h3>
+        <p>Map out your first conversations with local customers and partners.</p>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="https://www.instagram.com/karu_in_japan/">
+        <svg class="illustration" viewBox="0 0 96 84" aria-hidden="true" focusable="false"><path class="wash" d="M13 12h70v58H13Z"/><path d="M24 23h48v42H24ZM32 36h32M32 46h32M32 56h20"/><circle cx="20" cy="72" r="4"/><circle cx="76" cy="72" r="4"/></svg>
+        <h3>Japan-only finds</h3>
+        <p>Follow my search for limited releases and local collectibles on Instagram.</p>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+  <section id="about">
+    <div class="frame story section">
+      <img src="/assets/nagoya-graduation.webp" loading="lazy" alt="Karu at his Nagoya University graduation">
+      <div>
+        <p class="label">My story</p>
+        <h2>From Tunisia<br>to <em>Nagoya.</em></h2>
+        <p>I came to Japan on a MEXT scholarship and earned my master’s in engineering at Nagoya University. Today I work here as an engineer and tutor.</p>
+        <p>I remember trying to choose a lab from half a world away. Now I help students read through lab websites, put their research into words, and practice the conversations they’ll have here.</p>
+        <a class="text-link" href="/services/study-in-japan-mext/">Work with me on MEXT →</a>
+      </div>
+    </div>
+  </section>
+  <div class="frame community section">
+    <section id="events">
+      <p class="label">In person</p>
+      <h2>Meet in Nagoya</h2>
+      <p>Join me for city walks, shared meals, and board games with locals and newcomers.</p>
+      <a class="text-link" href="https://www.meetup.com/explorenagoya/">See events on Meetup ↗</a>
+    </section>
+    <section id="watch">
+      <p class="label">On camera</p>
+      <h2>Life in Japan</h2>
+      <p>Come along for everyday life in Japan, study advice, and special editions I find along the way.</p>
+      <a class="text-link" href="https://www.youtube.com/@Karu_in_japan">YouTube ↗</a>
+      <a class="text-link" href="https://www.instagram.com/karu_in_japan/">Instagram ↗</a>
+    </section>
+  </div>
+  <section class="frame questions section" id="faq">
+    <div id="how">
+      <h2>Study questions</h2>
+      <a class="text-link" id="prepare" href="/services/study-in-japan-mext/#prepare">Build your MEXT prep notes →</a>
+    </div>
     <div>
-      <h2>Japan, made easier to navigate</h2>
-      <p>From studying and building a career to discovering Japanese culture and special edition finds, I share practical insight shaped by my own experience living and working in Japan.</p>
-      <p>Whether you are preparing for MEXT, planning a business move, searching for the right Japanese product, or taking your first step into the Japanese language, we can turn a complicated idea into a clear, personal plan.</p>
-      <p>My approach is simple: listen carefully, explain honestly, and help you choose the next step that makes sense for your goals.</p>
+      <details><summary>Can we talk if I’m applying outside MEXT?</summary><p>Yes. We can compare programs and talk about studying, living, or working in Japan.</p></details>
+      <details><summary>What feedback can I expect?</summary><p>We’ll look at what a reader or interviewer needs to understand and which parts of your application to strengthen first.</p></details>
     </div>
-  </div>
-</section>
-<section class="frame community" aria-label="Events and social content">
-  <article class="event-panel" id="events">
-    <p class="eyebrow">Meet in person</p>
-    <h2>Experience Nagoya</h2>
-    <p>Discover local culture through city walks, meetups, shared meals, and relaxed community gatherings.</p>
-    <a class="button outline" href="https://www.meetup.com/explorenagoya/">Explore Nagoya on Meetup</a>
-  </article>
-  <article class="watch-panel" id="watch">
-    <p class="eyebrow">Come with me</p>
-    <h2>Follow the journey</h2>
-    <p>Join Karu Chan for videos about life in Japan, Japanese culture, study, business, and special finds.</p>
-    <div class="social-actions">
-      <a class="button outline" href="https://www.youtube.com/@Karu_in_japan">Watch on YouTube</a>
-      <a class="button outline" href="https://www.instagram.com/karu_in_japan/?hl=en">Follow on Instagram</a>
-    </div>
-  </article>
-</section>
-<section class="frame prep-intro" id="how">
-  <h2>Plan your MEXT session</h2>
-  <p>Choose your application stage and get a checklist of what to bring and what to ask.</p>
-  <a href="services/study-in-japan-mext/#prepare" id="prepare">Build your prep notes</a>
-</section>
-<section class="frame faq-section" id="faq">
-  <h2>MEXT and study questions</h2>
-  <details><summary>Can we talk if I’m applying outside MEXT?</summary><p>Yes. We can compare programs and talk about studying, living, or working in Japan.</p></details>
-  <details><summary>What feedback can I expect?</summary><p>We’ll look at what a reader or interviewer needs to understand and which parts of your application to strengthen first.</p></details>
-</section>
+  </section>
 </main>
-<footer class="site-footer">
-  <div class="frame footer-inner">
-    <a class="brand" href="./"><img src="assets/compass.svg" width="30" height="30" alt="">Karu Chan</a>
-    <nav aria-label="Social media">
-      <a href="https://www.meetup.com/explorenagoya/">Meetup</a>
-      <a href="https://www.youtube.com/@Karu_in_japan">YouTube</a>
-      <a href="https://www.instagram.com/karu_in_japan/?hl=en">Instagram</a>
-    </nav>
-  </div>
+<footer class="frame mast">
+  <a class="brand" href="/" aria-label="Karu Chan home"><span aria-hidden="true"></span>Karu Chan</a>
+  <nav aria-label="Social">
+    <a href="https://www.meetup.com/explorenagoya/">Meetup</a>
+    <a href="https://www.youtube.com/@Karu_in_japan">YouTube</a>
+    <a href="https://www.instagram.com/karu_in_japan/">Instagram</a>
+  </nav>
+  <a href="#main">Back to top ↑</a>
 </footer>
 </body>
 </html>
