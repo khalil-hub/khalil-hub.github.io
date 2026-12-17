@@ -54,7 +54,6 @@
   transform: rotate(45deg);
 }
 .az-product { font: italic 500 clamp(1.55rem, 2.55vw, 3rem)/1.15 var(--display); text-wrap: balance; }
-.az-panel .az-intro { margin-top: 1.3rem; max-width: 38ch; color: #e2e1cf; font-size: clamp(.98rem, 1.15vw, 1.2rem); }
 .az-panel .az-link {
   display: inline-flex;
   align-items: center;
@@ -115,6 +114,5 @@
 @media (prefers-reduced-motion: no-preference) {
   html:has(.az-page) { scroll-behavior: smooth; }
   .az-link span { transition: transform .3s; }
-  #family .az-link:hover span { transform: translateX(.4rem); }
   .az-page .az-link:hover span { transform: translateY(.3rem); }
 }

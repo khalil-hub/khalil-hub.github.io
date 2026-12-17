@@ -269,3 +269,23 @@ footer.mast { padding-block: 2.5rem; }
     }
   }
 }
+
+@media (min-width: 761px) and (max-width: 960px) {
+  header.mast nav { gap: 1.4vw; font-size: .875rem; }
+  header.mast { gap: .5rem; }
+  header.mast .brand { font-size: 1.35rem; }
+  header.mast .contact { padding-inline: .8rem; }
+}
+@media (max-width: 760px) {
+  header.mast nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0 .4rem;
+    font-size: clamp(.8rem, 3.4vw, .95rem);
+  }
+  header.mast nav a { white-space: nowrap; }
+}
+@media (max-width: 374px) {
+  header.mast nav { justify-content: center; column-gap: 1rem; }
+}
